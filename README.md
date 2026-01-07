@@ -48,6 +48,7 @@ In a terminal window:
 ```bash
 cd bot
 uv venv
+source .venv/bin/activate
 uv sync
 ```
 
@@ -58,6 +59,7 @@ In a separate terminal window:
 ```bash
 cd nat
 uv venv
+source .venv/bin/activate
 uv sync
 ```
 
